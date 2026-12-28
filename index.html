@@ -4,10 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>IT Academy — Bosh sahifa</title>
+    <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-    <a href="#main-content">Asosiy mazmunga o'tish</a>
-    <header>
+    <a class="skip-link" href="#main-content">Asosiy mazmunga o'tish</a>
+    <header class="site-header">
         <p>IT Academy · HTML imtihoni uchun namuna</p>
         <nav aria-label="Asosiy navigatsiya">
             <a href="./index.html" aria-current="page">Bosh sahifa</a> |
@@ -16,20 +17,23 @@
             <a href="./index.html#aloqa">Aloqa</a>
         </nav>
     </header>
-    <hr>
 
     <main id="main-content">
         <h1>IT Academy</h1>
         <h2>Kelajagingizni biz bilan boshlang!</h2>
 
-        <section>
+        <section class="intro">
             <h2>O'quv markazi haqida</h2>
             <p>IT Academy — dasturlash va raqamli dizaynni o'rganishga mo'ljallangan o'quv markazi. Mashg'ulotlar amaliy loyihalar asosida o'tadi. Frontend guruhida birinchi loyihangizni HTML bilan boshlaysiz.</p>
             <p><i>Frontend Development</i> yo'nalishini tajribangiz bo'lmasa ham tanlashingiz mumkin. «Sinov darsi» guruh va dars uslubi bilan tanishish uchun o'tiladigan <mark>bepul birinchi mashg'ulot</mark>ni anglatadi.</p>
             <p>Markaz shiori — har bir katta loyiha birinchi kichik qadamdan boshlanadi.</p>
+            <p class="actions">
+                <a class="button" href="./2index.html">Kurslarni ko'rish</a>
+                <a class="button button-secondary" href="./1index.html">Ro'yxatdan o'tish</a>
+            </p>
         </section>
 
-        <figure>
+        <figure class="feature-image">
             <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Kompyuter sinfida dars o'tayotgan o'qituvchi va o'quvchilar" width="600">
             <figcaption>Amaliy mashg'ulotlar va kichik guruhlarda ta'lim.</figcaption>
         </figure>
@@ -45,7 +49,7 @@
             </ul>
         </section>
 
-        <figure>
+        <figure class="feature-image">
             <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Noutbukda birgalikda ishlayotgan jamoa" width="600">
             <figcaption>Jamoa bilan ishlash — o'rganishning muhim qismi.</figcaption>
         </figure>
@@ -70,5 +74,8 @@
             <p>O'qishni boshlash uchun <a href="./1index.html">ro'yxatdan o'tish formasini</a> to'ldiring.</p>
         </section>
     </main>
+    <footer class="site-footer">
+        <p>IT Academy · O'rganing, yarating, rivojlaning.</p>
+    </footer>
 </body>
 </html>
