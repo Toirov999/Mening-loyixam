@@ -4,10 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>IT Academy — Kurslar</title>
+    <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-    <a href="#main-content">Asosiy mazmunga o'tish</a>
-    <header>
+    <a class="skip-link" href="#main-content">Asosiy mazmunga o'tish</a>
+    <header class="site-header">
         <p>IT Academy · HTML imtihoni uchun namuna</p>
         <nav aria-label="Asosiy navigatsiya">
             <a href="./index.html">Bosh sahifa</a> |
@@ -16,7 +17,6 @@
             <a href="./index.html#aloqa">Aloqa</a>
         </nav>
     </header>
-    <hr>
 
     <main id="main-content">
         <h1>IT Academy kurslari</h1>
@@ -24,47 +24,49 @@
 
         <section>
             <h2>IT yo'nalishlari</h2>
-            <table>
-                <caption>Oylik narxlar so'mda</caption>
-                <thead>
-                    <tr>
-                        <th scope="col">№</th>
-                        <th scope="col">Kurs</th>
-                        <th scope="col">Muddat</th>
-                        <th scope="col">Dars vaqti</th>
-                        <th scope="col">Oylik narx</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <th scope="row">1</th>
-                        <td><strong>Frontend Development</strong></td>
-                        <td>4 oy</td>
-                        <td>Du, Chor, Ju<br>17:00–19:00</td>
-                        <td>600 000</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">2</th>
-                        <td><strong>Python Programming</strong></td>
-                        <td>5 oy</td>
-                        <td>Se, Pay, Sha<br>14:00–16:00</td>
-                        <td>700 000</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">3</th>
-                        <td><strong>Graphic Design</strong></td>
-                        <td>3 oy</td>
-                        <td>Du, Chor, Ju<br>09:00–11:00</td>
-                        <td>650 000</td>
-                    </tr>
-                </tbody>
-                <tfoot>
-                    <tr>
-                        <th colspan="4" scope="row">Jami oylik narx (chegirmasiz)</th>
-                        <td>1 950 000</td>
-                    </tr>
-                </tfoot>
-            </table>
+            <div class="table-scroll">
+                <table>
+                    <caption>Oylik narxlar so'mda</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">№</th>
+                            <th scope="col">Kurs</th>
+                            <th scope="col">Muddat</th>
+                            <th scope="col">Dars vaqti</th>
+                            <th scope="col">Oylik narx</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">1</th>
+                            <td><strong>Frontend Development</strong></td>
+                            <td>4 oy</td>
+                            <td>Du, Chor, Ju<br>17:00–19:00</td>
+                            <td>600 000</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">2</th>
+                            <td><strong>Python Programming</strong></td>
+                            <td>5 oy</td>
+                            <td>Se, Pay, Sha<br>14:00–16:00</td>
+                            <td>700 000</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">3</th>
+                            <td><strong>Graphic Design</strong></td>
+                            <td>3 oy</td>
+                            <td>Du, Chor, Ju<br>09:00–11:00</td>
+                            <td>650 000</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <th colspan="4" scope="row">Jami oylik narx (chegirmasiz)</th>
+                            <td>1 950 000</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
             <p>Narx va jadval imtihon uchun shartli.</p>
         </section>
 
@@ -89,5 +91,8 @@
 
         <p><a href="./1index.html">Kurslarga yozilish</a></p>
     </main>
+    <footer class="site-footer">
+        <p>IT Academy · O'rganing, yarating, rivojlaning.</p>
+    </footer>
 </body>
 </html>
