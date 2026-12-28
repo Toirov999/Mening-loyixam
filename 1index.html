@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Academy — Ro'yxatdan o'tish</title>
+</head>
+<body>
+    <a href="#main-content">Asosiy mazmunga o'tish</a>
+    <header>
+        <p>IT Academy · HTML imtihoni uchun namuna</p>
+        <nav aria-label="Asosiy navigatsiya">
+            <a href="./index.html">Bosh sahifa</a> |
+            <a href="./2index.html">Kurslar</a> |
+            <a href="./1index.html" aria-current="page">Ro'yxatdan o'tish</a> |
+            <a href="./index.html#aloqa">Aloqa</a>
+        </nav>
+    </header>
+    <hr>
+
+    <main id="main-content">
+        <h1>Ro'yxatdan o'tish</h1>
+        <p>Formani sinash uchun o'ylab topilgan ma'lumotlardan foydalaning. Natija brauzerda ko'rsatiladi. * bilan belgilangan maydonlar majburiy.</p>
+
+        <form method="get">
+            <fieldset>
+                <legend>Shaxsiy ma'lumotlar</legend>
+
+                <label for="first-name">Ismingiz *</label><br>
+                <input type="text" id="first-name" name="ism" placeholder="Masalan, Ali" autocomplete="given-name" required>
+                <br><br>
+
+                <label for="last-name">Familiyangiz *</label><br>
+                <input type="text" id="last-name" name="familiya" placeholder="Masalan, Karimov" autocomplete="family-name" required>
+                <br><br>
+
+                <label for="birth-date">Tug'ilgan sanangiz</label><br>
+                <input type="date" id="birth-date" name="tugilgan-sana">
+                <br><br>
+
+                <label for="age">Yoshingiz (10–65)</label><br>
+                <input type="number" id="age" name="yosh" min="10" max="65" value="18">
+                <br><br>
+
+                <fieldset>
+                    <legend>Jinsingiz</legend>
+                    <input type="radio" id="gender-male" name="jins" value="erkak">
+                    <label for="gender-male">Erkak</label><br>
+                    <input type="radio" id="gender-female" name="jins" value="ayol">
+                    <label for="gender-female">Ayol</label>
+                </fieldset>
+            </fieldset>
+
+            <fieldset>
+                <legend>Aloqa ma'lumotlari</legend>
+
+                <label for="phone">Telefon raqami *</label><br>
+                <input type="tel" id="phone" name="telefon" placeholder="+998 90 123 45 67" autocomplete="tel" required>
+                <br>
+                <small>Masalan, +998 90 123 45 67 yoki +998901234567.</small>
+                <br><br>
+
+                <label for="email">Elektron pochta *</label><br>
+                <input type="email" id="email" name="email" placeholder="ali@example.com" autocomplete="email" required>
+                <br><br>
+
+                <label for="password">Sinov paroli (kamida 8 belgi) *</label><br>
+                <input type="password" id="password" name="parol" placeholder="Kamida 8 belgi" minlength="8" autocomplete="new-password" required>
+                <br><br>
+
+                <label for="website">Telegram yoki portfolio havolasi</label><br>
+                <input type="url" id="website" name="havola" placeholder="https://example.com">
+                <br><br>
+
+                <label for="profile-photo">Profil rasmi</label><br>
+                <input type="file" id="profile-photo" name="profil-rasmi" accept="image/*">
+            </fieldset>
+
+            <fieldset>
+                <legend>Ta'lim ma'lumotlari</legend>
+
+                <label for="course">Kursni tanlang *</label><br>
+                <select id="course" name="kurs" required>
+                    <option value="">Kursni tanlang</option>
+                    <option value="frontend">Frontend Development</option>
+                    <option value="python">Python Programming</option>
+                    <option value="design">Graphic Design</option>
+                </select>
+                <br><br>
+
+                <fieldset>
+                    <legend>Ta'lim shakli *</legend>
+                    <input type="radio" id="study-offline" name="talim" value="offlayn" required>
+                    <label for="study-offline">Offlayn</label><br>
+                    <input type="radio" id="study-online" name="talim" value="onlayn">
+                    <label for="study-online">Onlayn</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Dars vaqti *</legend>
+                    <input type="radio" id="time-morning" name="vaqt" value="09:00" required>
+                    <label for="time-morning">09:00–11:00</label><br>
+                    <input type="radio" id="time-afternoon" name="vaqt" value="14:00">
+                    <label for="time-afternoon">14:00–16:00</label><br>
+                    <input type="radio" id="time-evening" name="vaqt" value="17:00">
+                    <label for="time-evening">17:00–19:00</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Qaysi texnologiyalarni bilasiz?</legend>
+                    <input type="checkbox" id="tech-html" name="texnologiya" value="HTML">
+                    <label for="tech-html">HTML</label><br>
+                    <input type="checkbox" id="tech-css" name="texnologiya" value="CSS">
+                    <label for="tech-css">CSS</label><br>
+                    <input type="checkbox" id="tech-js" name="texnologiya" value="JavaScript">
+                    <label for="tech-js">JavaScript</label><br>
+                    <input type="checkbox" id="tech-python" name="texnologiya" value="Python">
+                    <label for="tech-python">Python</label>
+                </fieldset>
+
+                <label for="reason">Nima uchun ushbu kursni tanladingiz?</label><br>
+                <textarea id="reason" name="sabab" rows="6" cols="60" placeholder="Fikringizni shu yerga yozing"></textarea>
+            </fieldset>
+
+            <p>
+                <input type="checkbox" id="consent" name="rozilik" required>
+                <label for="consent">Namuna qoidalariga roziman. *</label>
+            </p>
+            <p>Namuna qoidasi — forma uchun faqat sinov ma'lumotlarini ishlating.</p>
+            <button type="submit">Ro'yxatdan o'tishni sinash</button>
+        </form>
+    </main>
+</body>
+</html>
